@@ -8,6 +8,10 @@ log() {
     echo -e "\n=== $* ===\n"
 }
 
+log "Deleting .rpm's"
+
+rm *.rpm
+
 log "Starting system cleanup"
 
 # Clean package manager cache
