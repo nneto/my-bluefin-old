@@ -40,7 +40,7 @@ log "Installing RPM packages"
 # MEGA
 log "Installing megasync"
 mkdir -p /var/opt/megasync
-wget https://mega.nz/linux/repo/Fedora_43/x86_64/megasync-Fedora_43.x86_64.rpm && dnf5 install -y megasync-Fedora_43.x86_64.rpm
+wget https://mega.nz/linux/repo/Fedora_43/x86_64/megasync-Fedora_43.x86_64.rpm && sudo dnf5 install -y megasync-Fedora_43.x86_64.rpm
 wget https://mega.nz/linux/repo/Fedora_42/x86_64/nautilus-megasync-Fedora_42.x86_64.rpm && dnf5 install -y nautilus-megasync-Fedora_42.x86_64.rpm
 
 log "Installing Gitkraken"
